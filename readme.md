@@ -24,7 +24,7 @@ Cyberpunk-inspired, original design.
 - `pygame`, `numpy`, `pillow`
 
 ```
-pip install pygame numpy pillow
+pip install -r requirements.txt
 ```
 
 ## Usage
@@ -43,9 +43,16 @@ python main.py
 
 ### GIF options
 ```
-python main.py --seconds 8 --fps 25 --scale 0.75
+python main.py --segundos 8 --fps 25 --escala 0.75
 ```
-GIFs are saved in the project folder as `brazo_YYYYMMDD_HHMMSS.gif`.
+| Option | Default | Meaning |
+|---|---|---|
+| `--segundos` | 5 | Recording length in seconds |
+| `--fps` | 25 | GIF frame rate (25 or lower recommended) |
+| `--escala` | 1.0 | GIF size relative to the window (`0.5` shrinks the file a lot) |
+
+GIFs are saved in the project folder as `brazo_YYYYMMDD_HHMMSS.gif` (ignored by git).
+Demo GIFs live in `content/gifs/`.
 
 ## Project structure
 | File | Purpose |
@@ -54,7 +61,7 @@ GIFs are saved in the project folder as `brazo_YYYYMMDD_HHMMSS.gif`.
 | `geometria.py` | All shapes and their motion (arm, hand, hatch, cannon, gears, cables) |
 | `render.py` | ASCII renderer and GIF recorder |
 | `efectos.py` | Firing effects: recoil, muzzle flash, projectiles, sparks |
-| `MEMORIA.md` | Detailed design notes (in Spanish) |
+| `content/gifs/` | Demo GIFs |
 
 ## Roadmap
 - Control the arm with your real hand through the webcam (MediaPipe hand tracking)

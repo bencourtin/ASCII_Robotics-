@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# GIFs grabados (se guardan en la raíz; las demos van en content/gifs/)
+/brazo_*.gif
+
+# Notas locales
+memory.md
+
+# Sistema
+.DS_Store
