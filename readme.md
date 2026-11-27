@@ -17,6 +17,8 @@ Cyberpunk-inspired, original design.
 - Firing with muzzle flash, recoil, a projectile with a trail, and sparks
 - Built-in GIF recording
 
+![Demo](content/gif/brazo_20261127_144513.gif)
+
 ## Requirements
 - Python 3.9+
 - `pygame`, `numpy`, `pillow`
